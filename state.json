@@ -11,39 +11,19 @@
     "url": "https://sae.mec.gub.uy/sae/agendarReserva/Paso1.xhtml?e=9&a=84",
     "slots": [
       {
-        "date": "2027-03-17",
+        "date": "2027-03-19",
         "time": "12:00",
-        "label": "Miércoles 17 de marzo - 12:00 h"
-      },
-      {
-        "date": "2027-03-17",
-        "time": "12:30",
-        "label": "Miércoles 17 de marzo - 12:30 h"
-      },
-      {
-        "date": "2027-03-17",
-        "time": "13:30",
-        "label": "Miércoles 17 de marzo - 13:30 h"
+        "label": "Viernes 19 de marzo - 12:00 h"
       }
     ],
     "last_slots": [
       {
-        "date": "2027-03-17",
+        "date": "2027-03-19",
         "time": "12:00",
-        "label": "Miércoles 17 de marzo - 12:00 h"
-      },
-      {
-        "date": "2027-03-17",
-        "time": "12:30",
-        "label": "Miércoles 17 de marzo - 12:30 h"
-      },
-      {
-        "date": "2027-03-17",
-        "time": "13:30",
-        "label": "Miércoles 17 de marzo - 13:30 h"
+        "label": "Viernes 19 de marzo - 12:00 h"
       }
     ],
-    "last_seen_open": "2026-12-15 15:30 UTC"
+    "last_seen_open": "2026-12-15 15:40 UTC"
   },
   "dgrec-partidas-solo-titulares": {
     "status": "closed",
