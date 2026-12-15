@@ -12,11 +12,6 @@
     "slots": [
       {
         "date": "2027-03-29",
-        "time": "11:30",
-        "label": "Lunes 29 de marzo - 11:30 h"
-      },
-      {
-        "date": "2027-03-29",
         "time": "13:00",
         "label": "Lunes 29 de marzo - 13:00 h"
       },
@@ -29,11 +24,6 @@
     "last_slots": [
       {
         "date": "2027-03-29",
-        "time": "11:30",
-        "label": "Lunes 29 de marzo - 11:30 h"
-      },
-      {
-        "date": "2027-03-29",
         "time": "13:00",
         "label": "Lunes 29 de marzo - 13:00 h"
       },
@@ -43,7 +33,7 @@
         "label": "Lunes 29 de marzo - 13:30 h"
       }
     ],
-    "last_seen_open": "2026-12-15 16:00 UTC"
+    "last_seen_open": "2026-12-15 16:10 UTC"
   },
   "dgrec-partidas-solo-titulares": {
     "status": "closed",
