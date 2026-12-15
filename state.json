@@ -12,18 +12,18 @@
     "slots": [
       {
         "date": "2027-03-19",
-        "time": "12:00",
-        "label": "Viernes 19 de marzo - 12:00 h"
+        "time": "13:00",
+        "label": "Viernes 19 de marzo - 13:00 h"
       }
     ],
     "last_slots": [
       {
         "date": "2027-03-19",
-        "time": "12:00",
-        "label": "Viernes 19 de marzo - 12:00 h"
+        "time": "13:00",
+        "label": "Viernes 19 de marzo - 13:00 h"
       }
     ],
-    "last_seen_open": "2026-12-15 15:40 UTC"
+    "last_seen_open": "2026-12-15 15:50 UTC"
   },
   "dgrec-partidas-solo-titulares": {
     "status": "closed",
