@@ -12,38 +12,38 @@
     "slots": [
       {
         "date": "2027-03-01",
-        "time": "10:30",
-        "label": "Lunes 1 de marzo - 10:30 h"
+        "time": "12:00",
+        "label": "Lunes 1 de marzo - 12:00 h"
       },
       {
         "date": "2027-03-01",
-        "time": "11:00",
-        "label": "Lunes 1 de marzo - 11:00 h"
+        "time": "13:30",
+        "label": "Lunes 1 de marzo - 13:30 h"
       },
       {
         "date": "2027-03-01",
-        "time": "11:30",
-        "label": "Lunes 1 de marzo - 11:30 h"
+        "time": "14:00",
+        "label": "Lunes 1 de marzo - 14:00 h"
       }
     ],
     "last_slots": [
       {
         "date": "2027-03-01",
-        "time": "10:30",
-        "label": "Lunes 1 de marzo - 10:30 h"
+        "time": "12:00",
+        "label": "Lunes 1 de marzo - 12:00 h"
       },
       {
         "date": "2027-03-01",
-        "time": "11:00",
-        "label": "Lunes 1 de marzo - 11:00 h"
+        "time": "13:30",
+        "label": "Lunes 1 de marzo - 13:30 h"
       },
       {
         "date": "2027-03-01",
-        "time": "11:30",
-        "label": "Lunes 1 de marzo - 11:30 h"
+        "time": "14:00",
+        "label": "Lunes 1 de marzo - 14:00 h"
       }
     ],
-    "last_seen_open": "2026-12-15 14:20 UTC"
+    "last_seen_open": "2026-12-15 14:30 UTC"
   },
   "dgrec-partidas-solo-titulares": {
     "status": "open",
@@ -57,39 +57,39 @@
     "url": "https://sae.mec.gub.uy/sae/agendarReserva/Paso1.xhtml?e=9&a=82",
     "slots": [
       {
-        "date": "2027-03-02",
+        "date": "2027-03-11",
+        "time": "11:00",
+        "label": "Jueves 11 de marzo - 11:00 h"
+      },
+      {
+        "date": "2027-03-11",
         "time": "11:15",
-        "label": "Martes 2 de marzo - 11:15 h"
+        "label": "Jueves 11 de marzo - 11:15 h"
       },
       {
-        "date": "2027-03-02",
-        "time": "11:30",
-        "label": "Martes 2 de marzo - 11:30 h"
-      },
-      {
-        "date": "2027-03-04",
+        "date": "2027-03-16",
         "time": "10:30",
-        "label": "Jueves 4 de marzo - 10:30 h"
+        "label": "Martes 16 de marzo - 10:30 h"
       }
     ],
     "last_slots": [
       {
-        "date": "2027-03-02",
+        "date": "2027-03-11",
+        "time": "11:00",
+        "label": "Jueves 11 de marzo - 11:00 h"
+      },
+      {
+        "date": "2027-03-11",
         "time": "11:15",
-        "label": "Martes 2 de marzo - 11:15 h"
+        "label": "Jueves 11 de marzo - 11:15 h"
       },
       {
-        "date": "2027-03-02",
-        "time": "11:30",
-        "label": "Martes 2 de marzo - 11:30 h"
-      },
-      {
-        "date": "2027-03-04",
+        "date": "2027-03-16",
         "time": "10:30",
-        "label": "Jueves 4 de marzo - 10:30 h"
+        "label": "Martes 16 de marzo - 10:30 h"
       }
     ],
-    "last_seen_open": "2026-12-15 14:20 UTC"
+    "last_seen_open": "2026-12-15 14:30 UTC"
   },
   "_brevo": {
     "last_ping": "2026-12-15"
