@@ -12,38 +12,38 @@
     "slots": [
       {
         "date": "2027-03-01",
-        "time": "11:00",
-        "label": "Lunes 1 de marzo - 11:00 h"
-      },
-      {
-        "date": "2027-03-01",
-        "time": "11:30",
-        "label": "Lunes 1 de marzo - 11:30 h"
-      },
-      {
-        "date": "2027-03-01",
         "time": "12:00",
         "label": "Lunes 1 de marzo - 12:00 h"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "12:30",
+        "label": "Lunes 1 de marzo - 12:30 h"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "13:00",
+        "label": "Lunes 1 de marzo - 13:00 h"
       }
     ],
     "last_slots": [
       {
         "date": "2027-03-01",
-        "time": "11:00",
-        "label": "Lunes 1 de marzo - 11:00 h"
-      },
-      {
-        "date": "2027-03-01",
-        "time": "11:30",
-        "label": "Lunes 1 de marzo - 11:30 h"
-      },
-      {
-        "date": "2027-03-01",
         "time": "12:00",
         "label": "Lunes 1 de marzo - 12:00 h"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "12:30",
+        "label": "Lunes 1 de marzo - 12:30 h"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "13:00",
+        "label": "Lunes 1 de marzo - 13:00 h"
       }
     ],
-    "last_seen_open": "2026-12-16 14:20 UTC"
+    "last_seen_open": "2026-12-16 14:30 UTC"
   },
   "dgrec-partidas-solo-titulares": {
     "status": "closed",
