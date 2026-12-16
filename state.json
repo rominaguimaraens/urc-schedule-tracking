@@ -41,19 +41,39 @@
     "url": "https://sae.mec.gub.uy/sae/agendarReserva/Paso1.xhtml?e=9&a=82",
     "slots": [
       {
-        "date": "2027-03-16",
-        "time": "11:30",
-        "label": "Martes 16 de marzo - 11:30 h"
+        "date": "2027-03-30",
+        "time": "10:30",
+        "label": "Martes 30 de marzo - 10:30 h"
+      },
+      {
+        "date": "2027-03-30",
+        "time": "10:45",
+        "label": "Martes 30 de marzo - 10:45 h"
+      },
+      {
+        "date": "2027-03-30",
+        "time": "11:00",
+        "label": "Martes 30 de marzo - 11:00 h"
       }
     ],
     "last_slots": [
       {
-        "date": "2027-03-16",
-        "time": "11:30",
-        "label": "Martes 16 de marzo - 11:30 h"
+        "date": "2027-03-30",
+        "time": "10:30",
+        "label": "Martes 30 de marzo - 10:30 h"
+      },
+      {
+        "date": "2027-03-30",
+        "time": "10:45",
+        "label": "Martes 30 de marzo - 10:45 h"
+      },
+      {
+        "date": "2027-03-30",
+        "time": "11:00",
+        "label": "Martes 30 de marzo - 11:00 h"
       }
     ],
-    "last_seen_open": "2026-12-16 15:10 UTC"
+    "last_seen_open": "2026-12-16 15:20 UTC"
   },
   "_brevo": {
     "last_ping": "2026-12-16"
