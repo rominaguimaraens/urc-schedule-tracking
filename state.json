@@ -1,7 +1,7 @@
 {
   "dgrec-partidas-titulares-representantes": {
-    "status": "closed",
-    "since": "2026-12-15 16:20 UTC",
+    "status": "open",
+    "since": "2026-12-16 14:15 UTC",
     "failures": 0,
     "broken_alerted": false,
     "last_open_months": [
@@ -9,20 +9,41 @@
     ],
     "name": "Registro Civil · Foreign birth certificates (holder or representative)",
     "url": "https://sae.mec.gub.uy/sae/agendarReserva/Paso1.xhtml?e=9&a=84",
-    "slots": [],
-    "last_slots": [
+    "slots": [
       {
-        "date": "2027-03-29",
+        "date": "2027-03-01",
         "time": "13:00",
-        "label": "Lunes 29 de marzo - 13:00 h"
+        "label": "Lunes 1 de marzo - 13:00 h"
       },
       {
-        "date": "2027-03-29",
+        "date": "2027-03-01",
         "time": "13:30",
-        "label": "Lunes 29 de marzo - 13:30 h"
+        "label": "Lunes 1 de marzo - 13:30 h"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "14:00",
+        "label": "Lunes 1 de marzo - 14:00 h"
       }
     ],
-    "last_seen_open": "2026-12-15 16:10 UTC"
+    "last_slots": [
+      {
+        "date": "2027-03-01",
+        "time": "13:00",
+        "label": "Lunes 1 de marzo - 13:00 h"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "13:30",
+        "label": "Lunes 1 de marzo - 13:30 h"
+      },
+      {
+        "date": "2027-03-01",
+        "time": "14:00",
+        "label": "Lunes 1 de marzo - 14:00 h"
+      }
+    ],
+    "last_seen_open": "2026-12-16 14:15 UTC"
   },
   "dgrec-partidas-solo-titulares": {
     "status": "closed",
