@@ -12,42 +12,42 @@
     "slots": [
       {
         "date": "2027-03-31",
-        "time": "10:30",
-        "label": "Miércoles 31 de marzo - 10:30 h"
+        "time": "12:30",
+        "label": "Miércoles 31 de marzo - 12:30 h"
       },
       {
         "date": "2027-03-31",
-        "time": "11:00",
-        "label": "Miércoles 31 de marzo - 11:00 h"
+        "time": "13:00",
+        "label": "Miércoles 31 de marzo - 13:00 h"
       },
       {
         "date": "2027-03-31",
-        "time": "11:30",
-        "label": "Miércoles 31 de marzo - 11:30 h"
+        "time": "13:30",
+        "label": "Miércoles 31 de marzo - 13:30 h"
       }
     ],
     "last_slots": [
       {
         "date": "2027-03-31",
-        "time": "10:30",
-        "label": "Miércoles 31 de marzo - 10:30 h"
+        "time": "12:30",
+        "label": "Miércoles 31 de marzo - 12:30 h"
       },
       {
         "date": "2027-03-31",
-        "time": "11:00",
-        "label": "Miércoles 31 de marzo - 11:00 h"
+        "time": "13:00",
+        "label": "Miércoles 31 de marzo - 13:00 h"
       },
       {
         "date": "2027-03-31",
-        "time": "11:30",
-        "label": "Miércoles 31 de marzo - 11:30 h"
+        "time": "13:30",
+        "label": "Miércoles 31 de marzo - 13:30 h"
       }
     ],
-    "last_seen_open": "2026-12-17 03:00 UTC"
+    "last_seen_open": "2026-12-17 03:10 UTC"
   },
   "dgrec-partidas-solo-titulares": {
-    "status": "open",
-    "since": "2026-12-16 15:00 UTC",
+    "status": "closed",
+    "since": "2026-12-17 03:10 UTC",
     "failures": 0,
     "broken_alerted": false,
     "last_open_months": [
@@ -55,23 +55,7 @@
     ],
     "name": "Registro Civil · Foreign birth certificates (holder only)",
     "url": "https://sae.mec.gub.uy/sae/agendarReserva/Paso1.xhtml?e=9&a=82",
-    "slots": [
-      {
-        "date": "2027-03-30",
-        "time": "10:30",
-        "label": "Martes 30 de marzo - 10:30 h"
-      },
-      {
-        "date": "2027-03-30",
-        "time": "10:45",
-        "label": "Martes 30 de marzo - 10:45 h"
-      },
-      {
-        "date": "2027-03-30",
-        "time": "11:00",
-        "label": "Martes 30 de marzo - 11:00 h"
-      }
-    ],
+    "slots": [],
     "last_slots": [
       {
         "date": "2027-03-30",
