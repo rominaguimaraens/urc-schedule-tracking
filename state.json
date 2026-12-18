@@ -2,7 +2,7 @@
   "dgrec-partidas-titulares-representantes": {
     "status": "open",
     "since": "2026-12-18 10:40 UTC",
-    "failures": 1,
+    "failures": 2,
     "broken_alerted": false,
     "last_open_months": [
       "2027-03"
@@ -38,7 +38,7 @@
   "dgrec-partidas-solo-titulares": {
     "status": "closed",
     "since": "2026-12-17 03:10 UTC",
-    "failures": 1,
+    "failures": 2,
     "broken_alerted": false,
     "last_open_months": [
       "2027-03"
