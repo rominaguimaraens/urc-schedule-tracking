@@ -1,7 +1,7 @@
 {
   "dgrec-partidas-titulares-representantes": {
-    "status": "open",
-    "since": "2026-12-21 10:40 UTC",
+    "status": "closed",
+    "since": "2026-12-21 10:50 UTC",
     "failures": 0,
     "broken_alerted": false,
     "last_open_months": [
@@ -9,23 +9,7 @@
     ],
     "name": "Registro Civil · Foreign birth certificates (holder or representative)",
     "url": "https://sae.mec.gub.uy/sae/agendarReserva/Paso1.xhtml?e=9&a=84",
-    "slots": [
-      {
-        "date": "2027-03-10",
-        "time": "11:30",
-        "label": "Miércoles 10 de marzo - 11:30 h"
-      },
-      {
-        "date": "2027-03-10",
-        "time": "14:00",
-        "label": "Miércoles 10 de marzo - 14:00 h"
-      },
-      {
-        "date": "2027-03-12",
-        "time": "13:30",
-        "label": "Viernes 12 de marzo - 13:30 h"
-      }
-    ],
+    "slots": [],
     "last_slots": [
       {
         "date": "2027-03-10",
